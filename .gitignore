@@ -1,0 +1,17 @@
+## .NET build output
+bin/
+obj/
+*.user
+
+## Environment-specific config (may contain machine paths / device names / local overrides)
+appsettings.Development.json
+appsettings.Production.json
+
+## Editor / IDE
+.vs/
+.idea/
+*.suo
+
+## OS cruft
+.DS_Store
+Thumbs.db
