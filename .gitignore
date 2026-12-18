@@ -1,17 +1,13 @@
-## .NET build output
+## Build output
 bin/
 obj/
 *.user
+Directory.Build.local.props
 
-## Environment-specific config (may contain machine paths / device names / local overrides)
-appsettings.Development.json
-appsettings.Production.json
+## This machine's settings and API keys
+appsettings.*.json
 
-## Editor / IDE
 .vs/
 .idea/
-*.suo
-
-## OS cruft
 .DS_Store
 Thumbs.db

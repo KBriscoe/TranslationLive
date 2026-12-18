@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/TranslationLive/TranslationLive.csproj" />
+  <Project Path="tests/TranslationLive.Tests/TranslationLive.Tests.csproj" />
+</Solution>
